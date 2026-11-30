@@ -1,0 +1,22 @@
+<div class="change-password-container">
+    <h2>Changer le mot de passe</h2>
+    <form [formGroup]="passwordForm" (ngSubmit)="onSubmit()">
+        <div class="form-group">
+            <label for="newmdp">Nouveau mot de passe</label>
+            <input type="password" id="newmdp" formControlName="newmdp" placeholder="Entrez un nouveau mot de passe"
+                required />
+                @if (passwordForm.get('newmdp')?.invalid && passwordForm.get('newmdp')?.touched) {
+                    <div class="error-message">new Password is required.</div>
+                  }
+        </div>
+        <div class="form-group">
+            <label for="confirmmdp">Confirmez le mot de passe</label>
+            <input type="password" id="confirmmdp" formControlName="confirmmdp"
+                placeholder="Confirmez le nouveau mot de passe" required />
+                @if (passwordForm.get('confirmmdp')?.invalid && passwordForm.get('confirmmdp')?.touched) {
+                    <div class="error-message">Confirm your new Password is required.</div>
+                  }
+        </div>
+        <button type="submit" [disabled]="passwordForm.invalid">Changer le mot de passe</button>
+    </form>
+</div>

@@ -1,0 +1,38 @@
+<div class="login-box">
+    <p>Sign in</p>
+    <img src="logo.png" alt="" width="200px" height="170px">
+    
+    <form [formGroup]="userForm" (ngSubmit)="ngcreer(mail.value)">
+      <div class="user-box">
+        <input required="" name="" type="text"  formControlName="nom">
+        <label>nom</label>
+      </div>
+      <div class="user-box">
+        <input required="" name="" type="text" formControlName="prenom">
+        <label>prenom</label>
+      </div>
+      <div class="user-box">
+        <select required="" formControlName="dep">
+          <option value="" disabled selected hidden></option>
+          <option value="Informatique">Informatique</option>
+          <option value="Finance">Finance</option>
+          <option value="Management">Management</option>
+          <option value="Resource Humaine">Resource Humaine</option>
+        </select>
+        <label>Departement</label>
+      </div>
+      <div class="user-box">
+        <input required="" name="" type="text"  formControlName="mail" #mail>
+        <label>mail</label>
+      </div>
+      <div class="user-box">
+        <input required="" name="" type="password"  formControlName="pwd">
+        <label>mot de pasee</label>
+      </div>
+      <button class="btn" type="submit">
+        submit
+      </button>
+    </form>
+    <p>Vous avez un compte? <a [routerLink]="['/userlogin']"  class="a2">Connecter vous!</a></p>
+</div>
+

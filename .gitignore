@@ -1,0 +1,19 @@
+node_modules/
+**/node_modules/
+.env
+*.env
+!.env.example
+*.rar
+.dart_tool/
+**/.dart_tool/
+build/
+**/build/
+.angular/
+**/.angular/
+.idea/
+**/.idea/
+.flutter-plugins-dependencies
+frontend project fin etude/
+frontend_pfe/
+.DS_Store
+Thumbs.db

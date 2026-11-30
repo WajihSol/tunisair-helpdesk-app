@@ -1,0 +1,96 @@
+/* Style global pour le conteneur des tickets */
+div.ticket-container {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+/* Style pour chaque bloc de ticket */
+div.ticket {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Effet hover sur le bloc de ticket */
+div.ticket:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Style des informations principales */
+div.ticket h3 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  font-weight: bold;
+  width: 600px; 
+  border: 1px solid grey; 
+  border-radius: 20px; 
+  padding: 10px;
+}
+
+div.ticket p {
+  margin: 5px 0;
+  color: #555;
+}
+
+/* Style pour les spans des priorités */
+div.ticket span {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin-left: 5px;
+}
+
+/* Code couleur pour la priorité */
+div.ticket span.priorite-basse {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+div.ticket span.priorite-moyenne {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+div.ticket span.priorite-haute {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Code couleur pour le statut */
+div.ticket span.statut-ouvert {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+div.ticket span.statut-en-cours {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+/* Bouton Supprimer */
+div.ticket button.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+div.ticket button.delete-btn:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}

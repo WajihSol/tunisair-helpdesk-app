@@ -1,0 +1,175 @@
+.container {
+    max-width: 1000px;
+    width: 100%;
+    padding: 40px 50px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 60px;
+  }
+  
+  .container:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Titre principal */
+  h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #3e64ff;
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  /* Formulaire pour ouvrir un ticket */
+  .ticket-form {
+    background: #f8f8f8;
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .ticket-form h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #4a90e2;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  .ticket-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  /* Champs de formulaire */
+  .form-input {
+    width: 100%;
+    padding: 14px 20px;
+    border-radius: 6px;
+    border: 2px solid #e2e8f0;
+    font-size: 16px;
+    background-color: #f9fafb;
+    color: #333;
+    transition: border-color 0.3s, background-color 0.3s, box-shadow 0.3s;
+  }
+  
+  .form-input:focus {
+    border-color: #4a90e2;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(72, 147, 239, 0.5);
+    outline: none;
+  }
+  
+  /* Etiquette des champs */
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #4a90e2;
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+  }
+  
+  /* Selecteur de priorité et statut */
+  select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    padding: 14px 20px;
+    border-radius: 6px;
+    border: 2px solid #e2e8f0;
+    background-color: #f9fafb;
+    font-size: 16px;
+    color: #333;
+    transition: border-color 0.3s, background-color 0.3s, box-shadow 0.3s;
+  }
+  
+  select:focus {
+    border-color: #4a90e2;
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(72, 147, 239, 0.5);
+    outline: none;
+  }
+  
+  /* Bouton de soumission */
+  .submit-btn {
+    background-color: #3e64ff;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 16px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .submit-btn:hover {
+    background-color: #3057f1;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  }
+  
+  .submit-btn:active {
+    transform: scale(0.98);
+  }
+  
+  /* Animation et effets de survol */
+  .ticket-form:hover {
+    background-color: #ffffff;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+  }
+  
+  .container:hover .ticket-form {
+    transform: translateY(-5px);
+  }
+  
+  @media (max-width: 768px) {
+    .container {
+      padding: 30px 20px;
+    }
+  
+    h1 {
+      font-size: 32px;
+    }
+  
+    .ticket-form h2 {
+      font-size: 26px;
+    }
+  
+    .form-input, select {
+      font-size: 14px;
+    }
+  }
+  .error-message {
+    color: #ff4d4f; /* Couleur rouge pour signaler une erreur */
+    font-size: 0.9rem; /* Taille de la police légèrement plus petite */
+    margin-top: 5px; /* Espacement au-dessus du message */
+    background-color: #fff1f0; /* Fond rouge clair pour mettre en évidence */
+    border: 1px solid #ffa39e; /* Bordure légèrement plus foncée */
+    border-radius: 4px; /* Coins arrondis */
+    padding: 8px; /* Espace interne pour aérer le texte */
+    max-width: 300px; /* Largeur maximale */
+  }
+  
+  .error-message::before {
+    content: "⚠️ "; /* Icône d'avertissement avant le texte */
+    font-size: 1rem;
+  }
+  
+  .error-message > div {
+    margin-bottom: 5px; /* Espacement entre plusieurs messages d'erreur */
+  }

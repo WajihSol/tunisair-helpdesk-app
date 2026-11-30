@@ -1,0 +1,18 @@
+<div class="user-list-container">
+    @for (u of user; track $index) {
+        <div class="user-card">
+            <div class="user-info">
+                <h3>{{ u.nom }} {{ u.prenom }}</h3>
+                <p>ID : {{ u.id }}</p>
+                <p>Référence : {{ u.ref }}</p>
+            </div>
+            <button class="details-btn" [routerLink]="['/dashboardadmin', id,'user-info',u.id]">Voir Détails</button>
+            @if (!u.estadmin) {
+                <button class="details-btn" (click)="onActiveAdmin(u.id)">Activer le mode admin</button>
+            }
+            @else {
+                <button class="details-btn" (click)="onDesactiveAdmin(u.id)">Desactiver le mode admin</button>
+            }
+        </div>
+    }
+</div>

@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "dc92",
+      "nom": "yossef",
+      "prenom": "amri",
+      "dep": "informatique",
+      "ref": "17AF",
+      "estadmin": true,
+      "mail": "yossef.amri@example.com",
+      "pwd": "password123"
+    },
+    {
+      "id": "ab34",
+      "nom": "mehdi",
+      "prenom": "benali",
+      "dep": "gestion",
+      "ref": "22BG",
+      "estadmin": false,
+      "mail": "mehdi.benali@example.com",
+      "pwd": "gestion2023"
+    },
+    {
+      "id": "ef56",
+      "nom": "sara",
+      "prenom": "mouad",
+      "dep": "marketing",
+      "ref": "31CM",
+      "estadmin": true,
+      "mail": "sara.mouad@example.com",
+      "pwd": "marketing2023"
+    },
+    {
+      "id": "gh78",
+      "nom": "amal",
+      "prenom": "elkadiri",
+      "dep": "finance",
+      "ref": "45DF",
+      "estadmin": false,
+      "mail": "amal.elkadiri@example.com",
+      "pwd": "finance2023"
+    }
+  ]
+}

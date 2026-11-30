@@ -1,0 +1,27 @@
+<div class="ticket-container">
+  @for (t of tickets; track $index) {
+  <div class="ticket">
+    <div>
+      <h3>Nom: {{ t.titre }}</h3>
+      <h3>description: {{ t.description }}</h3>
+      <p>Date de Creation : {{ t.date_creation | date}}</p>
+    </div>
+    <div>
+      <span [ngClass]="{
+            'priorite-basse': t.priorite === 'basse',
+            'priorite-moyenne': t.priorite === 'moyenne',
+            'priorite-haute': t.priorite === 'haute'
+          }">
+        Priorité : {{ t.priorite }}
+      </span>
+      <span [ngClass]="{
+          'statut-ouvert': t.statut === 'ouvert',
+          'statut-en-cours': t.statut === 'en cours'
+        }">Statut : {{ t.statut }}</span>
+    </div>
+    <div>
+      <button class="btn delete-btn"(click)="ondelete(t.id)">Supprimer</button>
+    </div>
+  </div>
+  }
+</div>

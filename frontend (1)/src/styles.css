@@ -1,0 +1,9 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* S'assurer que la hauteur du document est de 100% */
+
+  background: #000000 url('/fond.jpg') no-repeat center center;
+  background-size: cover;
+}
+

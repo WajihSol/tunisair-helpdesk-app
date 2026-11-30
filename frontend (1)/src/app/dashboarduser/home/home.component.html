@@ -1,0 +1,40 @@
+<div class="container mt-4">
+    <div class="row g-3">
+        <div class="col-md-4">
+            <a [routerLink]="['/dashboarduser', id,'ticket']"class="card p-3 text-decoration-none">
+                <div class="icon-container mb-2">
+                    <i class="fas fa-ticket-alt"></i>
+                </div>
+                <h5 class="card-title">Ouvrir un Ticket</h5>
+                <p class="card-text">Soumettez un nouveau ticket pour signaler un problème ou une demande d'assistance.</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a [routerLink]="['/dashboarduser', id,'ia']" class="card p-3 text-decoration-none">
+                <div class="icon-container mb-2">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h5 class="card-title">Consulter l'IA</h5>
+                <p class="card-text">Utilisez notre intelligence artificielle pour trouver rapidement des solutions.</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a [routerLink]="['/dashboarduser', id,'changer-mdp']" class="card p-3 text-decoration-none">
+                <div class="icon-container mb-2">
+                    <i class="fas fa-key"></i>
+                </div>
+                <h5 class="card-title">Changer Mot de Passe</h5>
+                <p class="card-text">Mettez à jour votre mot de passe pour sécuriser votre compte.</p>
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a [routerLink]="['/dashboarduser', id,'list-ticket']" class="card p-3 text-decoration-none">
+                <div class="icon-container mb-2">
+                    <i class="fas fa-list-alt"></i>
+                </div>
+                <h5 class="card-title">Voir Mes Problèmes</h5>
+                <p class="card-text">Consultez l'historique et le statut de vos tickets et problèmes signalés.</p>
+            </a>
+        </div>
+    </div>
+</div>

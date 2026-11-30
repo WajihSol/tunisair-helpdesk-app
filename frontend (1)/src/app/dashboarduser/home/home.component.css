@@ -1,0 +1,66 @@
+.card {
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    background-color: white;
+    border-radius: 10px;
+    color: inherit; /* Conserve la couleur de texte par défaut */
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+}
+
+.icon-container {
+    font-size: 2rem;
+    color: #007bff;
+    transition: color 0.3s ease;
+}
+
+.card:hover .icon-container {
+    color: #0056b3;
+}
+
+.card-title {
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.card:hover .card-title {
+    color: #007bff;
+}
+
+.card-text {
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+.card:hover .card-text {
+    color: #333;
+}
+
+/* Animation d'apparition */
+.card {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.row {
+    row-gap: 20px;
+}
+
+a.card {
+    text-decoration: none;
+}

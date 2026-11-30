@@ -1,0 +1,32 @@
+<div class="login-box">
+    <p>Login</p>
+    <img src="logo.png" alt="" width="200px" height="170px">
+    
+    <form [formGroup]="userForm">
+      <div class="user-box">
+        <input required="" name="" type="text" #login  formControlName="login">
+        <label>Email</label>
+      </div>
+      @if (userForm.get('login')?.invalid && userForm.get('login')?.touched) {
+        <div class="error-message">
+          @if (userForm.get('login')?.hasError('required')) {
+            Email is required.
+          }
+          @if (userForm.get('login')?.hasError('login')) {
+            Invalid email format.
+          }
+        </div>
+      }
+      <div class="user-box">
+        <input required="" name="" type="password" #pwd formControlName="pwd">
+        <label>Password</label>
+      </div>
+      @if (userForm.get('pwd')?.invalid && userForm.get('pwd')?.touched) {
+        <div class="error-message">Password is required.</div>
+      }
+      <button class="btn" type="button" (click)="onConnect(login.value,pwd.value)">
+        Login
+      </button>
+    </form>
+    <p>Vous n'avez pas de compte? <a [routerLink]="['/sign-in']"  class="a2">Crée un compte!</a></p>
+</div>

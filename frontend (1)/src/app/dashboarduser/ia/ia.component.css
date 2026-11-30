@@ -1,0 +1,128 @@
+/* Chat container */
+.chat-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+  overflow: hidden;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Messages container */
+.messages {
+  flex-grow: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #fff;
+  border-bottom: 2px solid #eee;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  animation: slideUp 0.3s ease-in-out;
+}
+
+/* User and Bot messages */
+.user-message, .gadour-message {
+  background-color: #f1f1f1;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  max-width: 80%;
+  position: relative;
+  word-wrap: break-word;
+  animation: messageFadeIn 0.3s ease-in-out;
+}
+
+/* User specific styling */
+.user-message {
+  background-color: #d0e8ff;
+  align-self: flex-end;
+  border-top-right-radius: 0;
+}
+
+/* Bot specific styling */
+.gadour-message {
+  background-color: #f0f0f0;
+  align-self: flex-start;
+  border-top-left-radius: 0;
+}
+
+/* Highlight sender */
+strong {
+  font-weight: bold;
+  color: #007bff;
+  margin-right: 8px;
+}
+
+/* Input container */
+.input-container {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: #f0f0f0;
+  border-top: 2px solid #eee;
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.input-container input {
+  flex-grow: 1;
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.input-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.input-container button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.input-container button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Hover effect for clickable messages */
+.messages .gadour-message a {
+  color: #007bff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.messages .gadour-message a:hover {
+  color: #0056b3;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(20px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes messageFadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}

@@ -1,0 +1,143 @@
+.user-info-card {
+  max-width: 450px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.user-info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.user-details {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 17px;
+}
+
+.user-details p {
+  margin: 8px 0;
+}
+
+.user-details strong {
+  color: #111;
+}
+
+/* Buttons */
+.back-button {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 5px;
+}
+
+.back-button:hover {
+  background: linear-gradient(135deg, #0056b3, #004494);
+  transform: scale(1.05);
+}
+
+.back-button:active {
+  transform: scale(0.95);
+}
+
+/* Ticket Container */
+.ticket-container {
+  width: 100%;
+  max-width: 800px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Ticket Card */
+.ticket {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.ticket:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.ticket h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.ticket p {
+  margin: 5px 0;
+  color: #555;
+}
+
+/* Priority & Status Labels */
+.ticket span {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  margin-left: 8px;
+  transition: all 0.3s ease;
+}
+
+.priorite-basse {
+  background: #d4edda;
+  color: #155724;
+}
+
+.priorite-moyenne {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.priorite-haute {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.statut-ouvert {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.statut-en-cours {
+  background: #ffeeba;
+  color: #856404;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: linear-gradient(135deg, #c0392b, #a93226);
+  transform: scale(1.05);
+}
+
+.delete-btn:active {
+  transform: scale(0.95);
+}

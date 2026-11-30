@@ -1,0 +1,42 @@
+<div class="user-info-card">
+  <div class="user-details">
+    <p><strong>Nom:</strong> {{user.nom}}</p>
+    <p><strong>Prénom:</strong> {{user.prenom}}</p>
+    <p><strong>Référence:</strong> {{user.ref}}</p>
+    <p><strong>Email:</strong> {{user.mail}}</p>
+  </div>
+  <button class="back-button" onclick="history.back()">Retour</button>
+  <button class="back-button" (click)="onshow(user.id)">Monter ses Tickets</button>
+</div>
+@if (Tickets.length!=0) {
+<div class="ticket-container">
+  @for (t of Tickets; track $index) {
+  <div class="ticket">
+    <div>
+      <h3>Nom: {{ t.titre }}</h3>
+      <h3>description: {{ t.description }}</h3>
+      <p>Date de Creation : {{ t.date_creation | date}}</p>
+    </div>
+    <div>
+      <span [ngClass]="{
+                'priorite-basse': t.priorite === 'basse',
+                'priorite-moyenne': t.priorite === 'moyenne',
+                'priorite-haute': t.priorite === 'haute'
+              }">
+        Priorité : {{ t.priorite }}
+      </span>
+      <span [ngClass]="{
+              'statut-ouvert': t.statut === 'ouvert',
+              'statut-en-cours': t.statut === 'en cours'
+            }">Statut : {{ t.statut }}</span>
+    </div>
+    <div>
+      <button class="btn delete-btn" (click)="ondelete(t.id)">Supprimer</button>
+    </div>
+  </div>
+  }
+</div>
+}
+@else {
+  <div class="ticket-container"><div class="ticket">l'utulisateur n'a aucun Ticket</div></div>
+}

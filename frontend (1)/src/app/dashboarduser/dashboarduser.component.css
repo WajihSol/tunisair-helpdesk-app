@@ -1,0 +1,129 @@
+
+/* Style pour l'en-tête */
+header {
+    width: 100%;
+    height: auto;
+    background-color: #F2ECE8;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    width: 150px;
+    height: 80px;
+}
+
+header div {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+}
+
+header div p {
+    margin: 0;
+    padding: 0;
+}
+
+header div button {
+    margin-left: 20px;
+    width: 156px;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    background: red;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+    background: #e62222;
+    position: relative;
+}
+
+header div button, header div button span {
+    transition: 200ms;
+}
+
+header div button .text {
+    transform: translateX(8px);
+    color: white;
+    font-weight: bold;
+}
+
+header div button .icon {
+    position: absolute;
+    border-left: 1px solid #c41b1b;
+    transform: translateX(115px);
+    height: 40px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header div button svg {
+    width: 15px;
+    fill: #eee;
+}
+
+header div button:hover {
+    background: #ff3636;
+}
+
+header div button:hover .text {
+    color: transparent;
+}
+
+header div button:hover .icon {
+    width: 150px;
+    border-left: none;
+    transform: translateX(0);
+}
+
+header div button:focus {
+    outline: none;
+}
+
+header div button:active .icon svg {
+    transform: scale(0.8);
+}
+/* Style pour la barre de navigation */
+nav {
+    float: left;
+    width: 13%;
+    height: 100vh;
+    background-color: #1D347A;
+    display: flex;
+    flex-direction: column;
+    padding: 15px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+    width: calc(100% - 20px);
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border-radius: 5px;
+    background-color: transparent;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+    background-color: #7382AD;
+    transform: translateX(5px);
+}
+/* Section principale */
+section {
+    float: right;
+    background-color: #C7B7B3; /* Couleur de fond demandée */
+    padding: 20px;
+    width: 87%;
+    height: 100vh;
+}
+
+section h1 {
+    margin-top: 0;
+}
